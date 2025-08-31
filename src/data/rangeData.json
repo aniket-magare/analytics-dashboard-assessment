@@ -1,0 +1,22 @@
+[
+  {
+    "rangeBracket": "0-50",
+    "count": 35600
+  },
+  {
+    "rangeBracket": "51-100",
+    "count": 3597
+  },
+  {
+    "rangeBracket": "101-150",
+    "count": 1152
+  },
+  {
+    "rangeBracket": "151-200",
+    "count": 818
+  },
+  {
+    "rangeBracket": "201+",
+    "count": 8833
+  }
+]

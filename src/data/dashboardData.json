@@ -1,0 +1,26 @@
+{
+  "totalVehicles": 50000,
+  "uniqueStates": 1,
+  "topMakes": [
+    {
+      "make": "TESLA",
+      "count": 23127
+    },
+    {
+      "make": "NISSAN",
+      "count": 3909
+    },
+    {
+      "make": "CHEVROLET",
+      "count": 3543
+    },
+    {
+      "make": "BMW",
+      "count": 2214
+    },
+    {
+      "make": "FORD",
+      "count": 2028
+    }
+  ]
+}

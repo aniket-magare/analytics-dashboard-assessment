@@ -1,0 +1,7 @@
+[
+  { "month": "Jan", "energy": 1200, "sessions": 300 },
+  { "month": "Feb", "energy": 1100, "sessions": 280 },
+  { "month": "Mar", "energy": 950, "sessions": 260 },
+  { "month": "Apr", "energy": 1300, "sessions": 320 },
+  { "month": "May", "energy": 1250, "sessions": 310 }
+]

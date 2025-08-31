@@ -1,0 +1,662 @@
+[
+  {
+    "make": "TESLA",
+    "model": "MODEL Y",
+    "count": 10389
+  },
+  {
+    "make": "TESLA",
+    "model": "MODEL 3",
+    "count": 8808
+  },
+  {
+    "make": "NISSAN",
+    "model": "LEAF",
+    "count": 3770
+  },
+  {
+    "make": "TESLA",
+    "model": "MODEL S",
+    "count": 2150
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "BOLT EV",
+    "count": 1828
+  },
+  {
+    "make": "TESLA",
+    "model": "MODEL X",
+    "count": 1765
+  },
+  {
+    "make": "JEEP",
+    "model": "WRANGLER",
+    "count": 1171
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "VOLT",
+    "count": 1085
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "ID.4",
+    "count": 1007
+  },
+  {
+    "make": "CHRYSLER",
+    "model": "PACIFICA",
+    "count": 908
+  },
+  {
+    "make": "KIA",
+    "model": "NIRO",
+    "count": 887
+  },
+  {
+    "make": "FORD",
+    "model": "MUSTANG MACH-E",
+    "count": 815
+  },
+  {
+    "make": "BMW",
+    "model": "X5",
+    "count": 731
+  },
+  {
+    "make": "TOYOTA",
+    "model": "PRIUS PRIME",
+    "count": 662
+  },
+  {
+    "make": "RIVIAN",
+    "model": "R1S",
+    "count": 649
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "IONIQ 5",
+    "count": 619
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4 PRIME",
+    "count": 571
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "BOLT EUV",
+    "count": 569
+  },
+  {
+    "make": "KIA",
+    "model": "EV6",
+    "count": 564
+  },
+  {
+    "make": "BMW",
+    "model": "I3",
+    "count": 546
+  },
+  {
+    "make": "RIVIAN",
+    "model": "R1T",
+    "count": 422
+  },
+  {
+    "make": "VOLVO",
+    "model": "XC90",
+    "count": 419
+  },
+  {
+    "make": "DODGE",
+    "model": "HORNET",
+    "count": 412
+  },
+  {
+    "make": "FORD",
+    "model": "FUSION",
+    "count": 361
+  },
+  {
+    "make": "FORD",
+    "model": "C-MAX",
+    "count": 345
+  },
+  {
+    "make": "BMW",
+    "model": "I4",
+    "count": 325
+  },
+  {
+    "make": "VOLVO",
+    "model": "XC60",
+    "count": 324
+  },
+  {
+    "make": "SUBARU",
+    "model": "SOLTERRA",
+    "count": 323
+  },
+  {
+    "make": "VOLKSWAGEN",
+    "model": "E-GOLF",
+    "count": 321
+  },
+  {
+    "make": "VOLVO",
+    "model": "XC40",
+    "count": 306
+  },
+  {
+    "make": "AUDI",
+    "model": "E-TRON",
+    "count": 288
+  },
+  {
+    "make": "FORD",
+    "model": "F-150",
+    "count": 284
+  },
+  {
+    "make": "POLESTAR",
+    "model": "PS2",
+    "count": 276
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "KONA ELECTRIC",
+    "count": 262
+  },
+  {
+    "make": "FIAT",
+    "model": "500",
+    "count": 231
+  },
+  {
+    "make": "TOYOTA",
+    "model": "PRIUS PLUG-IN",
+    "count": 228
+  },
+  {
+    "make": "JEEP",
+    "model": "GRAND CHEROKEE",
+    "count": 228
+  },
+  {
+    "make": "BMW",
+    "model": "IX",
+    "count": 218
+  },
+  {
+    "make": "AUDI",
+    "model": "Q5 E",
+    "count": 211
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "OUTLANDER",
+    "count": 211
+  },
+  {
+    "make": "PORSCHE",
+    "model": "TAYCAN",
+    "count": 205
+  },
+  {
+    "make": "MINI",
+    "model": "HARDTOP",
+    "count": 198
+  },
+  {
+    "make": "HONDA",
+    "model": "CLARITY",
+    "count": 195
+  },
+  {
+    "make": "AUDI",
+    "model": "A3",
+    "count": 181
+  },
+  {
+    "make": "AUDI",
+    "model": "Q4",
+    "count": 152
+  },
+  {
+    "make": "KIA",
+    "model": "SPORTAGE",
+    "count": 145
+  },
+  {
+    "make": "NISSAN",
+    "model": "ARIYA",
+    "count": 139
+  },
+  {
+    "make": "BMW",
+    "model": "330E",
+    "count": 132
+  },
+  {
+    "make": "KIA",
+    "model": "SORENTO",
+    "count": 130
+  },
+  {
+    "make": "BMW",
+    "model": "530E",
+    "count": 122
+  },
+  {
+    "make": "KIA",
+    "model": "SOUL",
+    "count": 112
+  },
+  {
+    "make": "MAZDA",
+    "model": "CX-90",
+    "count": 110
+  },
+  {
+    "make": "PORSCHE",
+    "model": "CAYENNE",
+    "count": 101
+  },
+  {
+    "make": "FORD",
+    "model": "ESCAPE",
+    "count": 98
+  },
+  {
+    "make": "VOLVO",
+    "model": "C40",
+    "count": 98
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQB-CLASS",
+    "count": 97
+  },
+  {
+    "make": "BMW",
+    "model": "X3",
+    "count": 92
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQE-CLASS SUV",
+    "count": 87
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "IONIQ 6",
+    "count": 86
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQS-CLASS SUV",
+    "count": 82
+  },
+  {
+    "make": "CADILLAC",
+    "model": "LYRIQ",
+    "count": 74
+  },
+  {
+    "make": "AUDI",
+    "model": "Q8",
+    "count": 71
+  },
+  {
+    "make": "FORD",
+    "model": "TRANSIT",
+    "count": 70
+  },
+  {
+    "make": "LUCID",
+    "model": "AIR",
+    "count": 68
+  },
+  {
+    "make": "TOYOTA",
+    "model": "BZ4X",
+    "count": 68
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "IONIQ",
+    "count": 67
+  },
+  {
+    "make": "KIA",
+    "model": "SOUL EV",
+    "count": 66
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "KONA",
+    "count": 66
+  },
+  {
+    "make": "RIVIAN",
+    "model": "EDV",
+    "count": 65
+  },
+  {
+    "make": "LEXUS",
+    "model": "NX",
+    "count": 62
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "SANTA FE",
+    "count": 59
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "TUCSON",
+    "count": 59
+  },
+  {
+    "make": "JAGUAR",
+    "model": "I-PACE",
+    "count": 58
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLC-CLASS",
+    "count": 56
+  },
+  {
+    "make": "MINI",
+    "model": "COUNTRYMAN",
+    "count": 55
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "SPARK",
+    "count": 53
+  },
+  {
+    "make": "FORD",
+    "model": "FOCUS",
+    "count": 53
+  },
+  {
+    "make": "KIA",
+    "model": "EV9",
+    "count": 51
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQS-CLASS SEDAN",
+    "count": 51
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "B-CLASS",
+    "count": 46
+  },
+  {
+    "make": "AUDI",
+    "model": "E-TRON SPORTBACK",
+    "count": 43
+  },
+  {
+    "make": "LEXUS",
+    "model": "RZ 450E",
+    "count": 40
+  },
+  {
+    "make": "SMART",
+    "model": "FORTWO ELECTRIC DRIVE",
+    "count": 40
+  },
+  {
+    "make": "AUDI",
+    "model": "Q5",
+    "count": 39
+  },
+  {
+    "make": "VOLVO",
+    "model": "S60",
+    "count": 36
+  },
+  {
+    "make": "AUDI",
+    "model": "E-TRON GT",
+    "count": 34
+  },
+  {
+    "make": "LINCOLN",
+    "model": "AVIATOR",
+    "count": 33
+  },
+  {
+    "make": "GENESIS",
+    "model": "GV60",
+    "count": 32
+  },
+  {
+    "make": "PORSCHE",
+    "model": "PANAMERA",
+    "count": 31
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "GLE-CLASS",
+    "count": 27
+  },
+  {
+    "make": "KIA",
+    "model": "OPTIMA",
+    "count": 25
+  },
+  {
+    "make": "TOYOTA",
+    "model": "PRIUS",
+    "count": 21
+  },
+  {
+    "make": "BMW",
+    "model": "I8",
+    "count": 18
+  },
+  {
+    "make": "TOYOTA",
+    "model": "RAV4",
+    "count": 18
+  },
+  {
+    "make": "CADILLAC",
+    "model": "ELR",
+    "count": 18
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "EQE-CLASS SEDAN",
+    "count": 18
+  },
+  {
+    "make": "LINCOLN",
+    "model": "CORSAIR",
+    "count": 16
+  },
+  {
+    "make": "HYUNDAI",
+    "model": "SONATA",
+    "count": 16
+  },
+  {
+    "make": "SMART",
+    "model": "FORTWO",
+    "count": 15
+  },
+  {
+    "make": "TESLA",
+    "model": "ROADSTER",
+    "count": 15
+  },
+  {
+    "make": "MITSUBISHI",
+    "model": "I-MIEV",
+    "count": 14
+  },
+  {
+    "make": "BMW",
+    "model": "I5",
+    "count": 14
+  },
+  {
+    "make": "SMART",
+    "model": "EQ FORTWO",
+    "count": 13
+  },
+  {
+    "make": "ALFA",
+    "model": "ROMEO TONALE",
+    "count": 13
+  },
+  {
+    "make": "SUBARU",
+    "model": "CROSSTREK",
+    "count": 13
+  },
+  {
+    "make": "VOLVO",
+    "model": "V60",
+    "count": 13
+  },
+  {
+    "make": "GENESIS",
+    "model": "G80",
+    "count": 12
+  },
+  {
+    "make": "LAND",
+    "model": "ROVER RANGE ROVER SPORT",
+    "count": 11
+  },
+  {
+    "make": "FISKER",
+    "model": "OCEAN",
+    "count": 11
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "C-CLASS",
+    "count": 9
+  },
+  {
+    "make": "GENESIS",
+    "model": "GV70",
+    "count": 8
+  },
+  {
+    "make": "VOLVO",
+    "model": "S90",
+    "count": 8
+  },
+  {
+    "make": "AUDI",
+    "model": "RS E-TRON GT",
+    "count": 7
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "BLAZER EV",
+    "count": 5
+  },
+  {
+    "make": "BMW",
+    "model": "I7",
+    "count": 5
+  },
+  {
+    "make": "BMW",
+    "model": "745E",
+    "count": 4
+  },
+  {
+    "make": "BMW",
+    "model": "740E",
+    "count": 4
+  },
+  {
+    "make": "MERCEDES-BENZ",
+    "model": "S-CLASS",
+    "count": 4
+  },
+  {
+    "make": "HONDA",
+    "model": "ACCORD",
+    "count": 3
+  },
+  {
+    "make": "FISKER",
+    "model": "KARMA",
+    "count": 3
+  },
+  {
+    "make": "CHEVROLET",
+    "model": "SILVERADO EV",
+    "count": 3
+  },
+  {
+    "make": "GMC",
+    "model": "HUMMER EV PICKUP",
+    "count": 3
+  },
+  {
+    "make": "AUDI",
+    "model": "A7",
+    "count": 3
+  },
+  {
+    "make": "BMW",
+    "model": "XM",
+    "count": 3
+  },
+  {
+    "make": "LAND",
+    "model": "ROVER RANGE ROVER",
+    "count": 2
+  },
+  {
+    "make": "FORD",
+    "model": "RANGER",
+    "count": 2
+  },
+  {
+    "make": "TH!NK",
+    "model": "CITY",
+    "count": 1
+  },
+  {
+    "make": "BENTLEY",
+    "model": "FLYING SPUR",
+    "count": 1
+  },
+  {
+    "make": "AUDI",
+    "model": "A8 E",
+    "count": 1
+  },
+  {
+    "make": "MAZDA",
+    "model": "MX-30",
+    "count": 1
+  },
+  {
+    "make": "AZURE",
+    "model": "DYNAMICS TRANSIT CONNECT ELECTRIC",
+    "count": 1
+  },
+  {
+    "make": "CADILLAC",
+    "model": "CT6",
+    "count": 1
+  }
+]
