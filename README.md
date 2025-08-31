@@ -1,126 +1,121 @@
-<<<<<<< HEAD
-=======
-<<<<<<< HEAD
->>>>>>> c1ec1d9 (Initial commit)
-# MapUp - Analytics Dashboard Assessment
+# Electric Vehicle Analytics Dashboard
+
+A React-based dashboard that visualizes key insights from the Electric Vehicle (EV) Population dataset. This project demonstrates data analysis, transformation, and interactive visualization using modern frontend technologies.
+
+## Live Demo
+
+[View the deployed dashboard](https://aniket-magare.github.io/analytics-dashboard-assessment)
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Features](#features)
+- [Dataset](#dataset)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Available Scripts](#available-scripts)
+- [Data Processing](#data-processing)
+- [Tech Stack](#tech-stack)
+- [Deployment](#deployment)
+- [License](#license)
+
+---
 
 ## Overview
 
-The objective of this assessment is to analyze the provided Electric Vehicle (EV) population data and create a frontend dashboard that visualizes key insights about the dataset. This repository contains the necessary data and instructions for you to demonstrate your analytical and dashboard creation skills. Feel free to use any tech stack you want to create the dashboard.
+This dashboard provides visual insights into the electric vehicle population data, including trends by model year, make/model popularity, range distribution, utility distribution, and more. The goal is to make EV data exploration intuitive and visually engaging.
 
-### We encourage the use of AI and LLM tools for this assessment! However, you must understand what you're building and be able to explain your implementation decisions.
+---
+
+## Features
+
+- **Summary Cards:** Total EVs, unique states, and top vehicle makes.
+- **Charts:**  
+  - Model Year Distribution  
+  - Make & Model Popularity  
+  - CAFV Eligibility Breakdown  
+  - Electric Range Distribution  
+  - Utility Distribution  
+  - EV Usage Over Time (sample)
+- **Responsive Design:** Built with Tailwind CSS for modern, mobile-friendly layouts.
+- **Data-Driven:** All visualizations are powered by pre-processed JSON data.
+
+---
 
 ## Dataset
 
-The Electric Vehicle Population dataset is available in the [Electric Vehicle Population Data (CSV)](./data-to-visualize/Electric_Vehicle_Population_Data.csv) within this repository, for more information about the dataset visit [kaggle dataset](https://www.kaggle.com/datasets/willianoliveiragibin/electric-vehicle-population).
+- **Source:** [Electric Vehicle Population Data (CSV)](./data-to-visualize/Electric_Vehicle_Population_Data.csv)
+- **Original:** [Kaggle Dataset](https://www.kaggle.com/datasets/willianoliveiragibin/electric-vehicle-population)
+- **Note:** The dataset has been reduced for optimal frontend performance.
 
-**Note:** We've reduced the dataset in the repository to keep the data size small in the frontend bundle.
+---
 
-## Tasks
+## Project Structure
 
-### Dashboard Creation:
+```
+├── public/
+├── src/
+│   ├── components/         # React components for charts and layout
+│   ├── data/               # Processed JSON data and scripts
+│   ├── scripts/            # Data exploration scripts (Node.js)
+│   ├── App.js              # Main app entry
+│   ├── index.js            # ReactDOM entry
+│   └── ...                 # Styles, tests, etc.
+├── data-to-visualize/      # Raw CSV data
+├── package.json
+├── tailwind.config.js
+└── README.md
+```
 
-- Create a frontend dashboard that presents key insights from the dataset.
-- Design the dashboard to effectively communicate important metrics and visualizations.
-- Include visual representations such as charts, graphs, or tables to showcase trends and relationships in the data.
-- Ensure the dashboard is user-friendly and intuitive for exploring the dataset.
+---
 
-### Deployment:
+## Getting Started
 
-- Deploy your frontend dashboard to a hosting platform of your choice.
-- Make sure the dashboard is publicly accessible.
+### Prerequisites
 
-## Evaluation Criteria
+- [Node.js](https://nodejs.org/) (v14 or newer recommended)
+- [npm](https://www.npmjs.com/)
 
-Your submission will be evaluated based on:
+### Installation
 
-- **Analytical Depth:** The depth of your analysis and insights derived from the dataset.
-- **Dashboard Design:** Clarity, aesthetics, and usability of the frontend dashboard.
-- **Insightfulness:** Effectiveness in conveying key insights about electric vehicles.
+1. **Clone the repository:**
+   ```sh
+   git clone https://github.com/aniket-magare/analytics-dashboard-assessment.git
+   cd analytics-dashboard-assessment
+   ```
 
-## Submission Guidelines
+2. **Install dependencies:**
+   ```sh
+   npm install
+   ```
 
-- Fork this repository to your GitHub account.
-- Complete your analysis and create the frontend dashboard.
-- Deploy the dashboard to a hosting platform.
-- Update this [README.md](README.md) file with the URL to your live dashboard.
-- **Repository Access:** Keep your repository private to avoid visibility by other candidates. Add the following email addresses as collaborators to the repository, these are our internal emails and will be evaluating your assessment:
-  - vedantp@mapup.ai
-  - ajayap@mapup.ai
-  - atharvd@mapup.ai
-- Finally, please fill out the google form that you received via email to submit the assessment for review.
-<<<<<<< HEAD
-=======
-=======
-# Getting Started with Create React App
+3. **Start the development server:**
+   ```sh
+   npm start
+   ```
+   Open [http://localhost:3000](http://localhost:3000) to view the app.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+---
 
 ## Available Scripts
 
-In the project directory, you can run:
+- `npm start` — Runs the app in development mode.
+- `npm run build` — Builds the app for production to the `build` folder.
+- `npm test` — Launches the test runner.
+- `npm run deploy` — Deploys the app to GitHub Pages (see [Deployment](#deployment)).
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Data Processing
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Raw CSV data is transformed into JSON files for efficient frontend use.
 
-### `npm test`
+- **Scripts:**  
+  - [`src/scripts/exploreData.js`](src/scripts/exploreData.js) — Explore and summarize the CSV data.
+  - [`src/data/generateDashboardData.js`](src/data/generateDashboardData.js) — Generate JSON files for dashboard charts.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
->>>>>>> 74aef8a (Main)
->>>>>>> c1ec1d9 (Initial commit)
+- **How to process data:**
+  1. Place the raw CSV in `data-to-visualize/`.
+  2. Run the data processing scripts with Node.js to generate JSON files in `src/data/`.
