@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/analytics-dashboard-assessment/static/css/main.f3ca6b5c.css",
+    "main.js": "/analytics-dashboard-assessment/static/js/main.f99b3612.js",
+    "static/js/453.082a534d.chunk.js": "/analytics-dashboard-assessment/static/js/453.082a534d.chunk.js",
+    "index.html": "/analytics-dashboard-assessment/index.html",
+    "main.f3ca6b5c.css.map": "/analytics-dashboard-assessment/static/css/main.f3ca6b5c.css.map",
+    "main.f99b3612.js.map": "/analytics-dashboard-assessment/static/js/main.f99b3612.js.map",
+    "453.082a534d.chunk.js.map": "/analytics-dashboard-assessment/static/js/453.082a534d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f3ca6b5c.css",
+    "static/js/main.f99b3612.js"
+  ]
+}
